@@ -9,7 +9,7 @@ This tutorial will aid you to recreate our SUTDoggo, adopted from the Stanford D
 3. [[XBee|3. XBee]]
 4. [[IMU|4. IMU]]
 5. [[ODrive|5. ODrive]]
-6. Motors
+6. [[Motors & Encoders|6. Motors & Encoders]]
 7. Putting it Together
 
 ## Clone the repository
