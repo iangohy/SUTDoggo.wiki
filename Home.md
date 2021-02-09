@@ -2,7 +2,7 @@ SUTDoggo is a highly agile robot designed to be an accessible platform for legge
 
 Check out the [original Stanford Doggo repository](https://github.com/Nate711/StanfordDoggoProject)!
 
-This tutorial will aid you to recreate our SUTDoggo, adopted from the Stanford Doggo.
+This tutorial will aid you to recreate our SUTDoggo, adopted from the Stanford Doggo. The build guide is organised in the following manner:
 
 1. [[Getting Started|1. Getting Started]]
 2. [[Teensy|2. Teensy]]
@@ -11,4 +11,13 @@ This tutorial will aid you to recreate our SUTDoggo, adopted from the Stanford D
 5. [[ODrive|5. ODrive]]
 6. Motors
 7. Putting it Together
+
+## Clone the repository
+Run the command below to clone our SUTDoggo repo
+```
+git clone https://github.com/sutd-robotics/SUTDoggo
+```
+
+## 1. Getting Started
+Ready to build? Continue on to [[1. Getting Started]]
   
