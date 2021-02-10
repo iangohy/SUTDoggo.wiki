@@ -11,6 +11,7 @@ This tutorial will aid you to recreate our SUTDoggo, adopted from the Stanford D
 5. [[ODrive|5. ODrive]]
 6. [[Motors & Encoders|6. Motors & Encoders]]
 7. Putting it Together
+8. Running SUTDoggo
 
 ## Clone the repository
 Run the command below to clone our SUTDoggo repo
