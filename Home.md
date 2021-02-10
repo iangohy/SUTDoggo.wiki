@@ -9,7 +9,7 @@ This tutorial will aid you to recreate our SUTDoggo, adopted from the Stanford D
 3. [[XBee|3. XBee]]
 4. [[IMU|4. IMU]]
 5. [[ODrive|5. ODrive]]
-6. [[Motors & Encoders|6. Motors & Encoders]]
+6. [[Motors and Encoders|6. Motors and Encoders]]
 7. Putting it Together
 8. Running SUTDoggo
 
@@ -18,6 +18,9 @@ Run the command below to clone our SUTDoggo repo
 ```
 git clone https://github.com/sutd-robotics/SUTDoggo
 ```
+
+## FAQ & Troubleshooting
+Do checkout the [[FAQ and Troubleshooting]] page if you have any queries.
 
 ## 1. Getting Started
 Ready to build? Continue on to [[1. Getting Started]]
