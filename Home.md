@@ -7,9 +7,9 @@ This tutorial will aid you to recreate our SUTDoggo, adopted from the Stanford D
 1. [[Getting Started|1. Getting Started]]
 2. [[Teensy|2. Teensy]]
 3. [[XBee|3. XBee]]
-4. [[IMU|4. IMU]]
+4. [[Motors and Encoders|6. Motors and Encoders]]
 5. [[ODrive|5. ODrive]]
-6. [[Motors and Encoders|6. Motors and Encoders]]
+6. [[IMU|4. IMU]]
 7. Putting it Together
 8. Running SUTDoggo
 
